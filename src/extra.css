@@ -1,0 +1,18 @@
+.ms{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:600;padding:11px}
+.or{display:flex;align-items:center;gap:10px;color:var(--mut);font-size:12px}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+.app.wide{max-width:1100px}.stats.six{grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-bottom:12px}.stats.six div{background:#fff;border:1px solid var(--line)}
+.chips{flex-wrap:wrap}
+.chart{display:flex;align-items:flex-end;gap:2px;height:160px;border-bottom:1px solid var(--line)}.col{flex:1;height:100%;display:flex}.bars{display:flex;align-items:flex-end;gap:1px;width:100%;height:100%}.bars i{flex:1;min-height:1px;border-radius:2px 2px 0 0}
+.s1{background:#4f46e5}.s2{background:#10b981}.s3{background:#f59e0b}.legend{display:flex;gap:14px;align-items:center;font-size:12px;color:var(--mut);margin-bottom:8px}.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:-8px}
+.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--mut);margin-top:4px}
+.tbl{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:8px 10px;border-top:1px solid var(--line);vertical-align:top;white-space:nowrap}th{font-size:12px;color:var(--mut);font-weight:600;border-top:0}.sortable{cursor:pointer;user-select:none}tr.dim{opacity:.5}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:10px}
+a.link{text-decoration:none}
+.role{width:auto;padding:4px 8px;font-size:12px}
+.sheet{position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.sheet-card{background:#fff;border-radius:16px;padding:18px;width:100%;max-width:420px;max-height:92vh;overflow:auto;display:flex;flex-direction:column;gap:6px}
+.ticket{text-align:center;align-items:center}.qr{width:100%;max-width:280px;image-rendering:pixelated;margin:10px 0}
+.cam{position:relative;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:1;margin-top:10px}.cam video{width:100%;height:100%;object-fit:cover}
+.cam i{position:absolute;inset:18%;border:3px solid #fff9;border-radius:14px;box-shadow:0 0 0 999px #0004}
+.row h3{flex:1}
+.emojis{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;font-size:30px;line-height:1}.emojis span{cursor:pointer;padding:4px;border-radius:10px}.emojis span.on{background:#ede9fe}

@@ -12,11 +12,11 @@ A web app for ISB club organisers to run intra-college events: reliable RSVPs wi
 | `supabase/migrations/` | Database schema, in the order applied to the live project |
 | `supabase/functions/test-login/` | Sign-in for the shared demo accounts |
 | `vercel.json`, `vite.config.js` | Hosting and build settings |
-| `src/`, `index.html`, `package.json` | App source (to be added; see CHANGELOG) |
+| `src/`, `index.html`, `package.json` | App source (React) |
 
 ## Running locally
 
-Once the app source is in place: `npm install`, then `npm run dev`.
+`npm install`, then `npm run dev`. `npm run build` makes the production build.
 
 ## Demo sign-in secret
 
