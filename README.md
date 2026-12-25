@@ -24,4 +24,4 @@ The `test-login` function reads its code from a Supabase secret called `DEMO_LOG
 
 ## Versions
 
-Each release is a tagged commit (`v0.1`, `v0.2`, …). See `CHANGELOG.md`.
+Each release gets a branch named `release/vX.Y` pointing at its commit; `main` is always the latest. See `CHANGELOG.md`.
